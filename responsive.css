@@ -1,0 +1,18 @@
+@media (max-width: 768px) { 
+    nav{
+        padding: 20px;
+    }
+    nav .menu{
+        display: none;
+    }
+    nav .btns{
+        display: none;
+    }
+    nav .mobile_menu{
+        display:block;
+        font-size: 30px;
+        cursor: pointer;
+    }
+    }
+    
+ 
